@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Number Railway</title>
+<meta name="description" content="Number Railway: a train world where math is the conductor's shorthand, from counting to grade 3.">
+<meta name="claude:search" content="Number Railway, train math game for a 6-year-old, counting to grade 3, place value, carrying, multiplication, time, yen, fractions">
+<meta name="theme-color" content="#eaf3ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Number Railway">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="l-en">
+<header class="top">
+  <button id="homeBtn" class="iconbtn" aria-label="Route map"><span class="i-map"></span></button>
+  <div id="where" class="where">Number Railway</div>
+  <div id="tickets" class="tickets" aria-label="Tickets"><span class="tk"></span><b id="tkN">0</b></div>
+  <button id="voiceBtn" class="iconbtn" aria-label="Voice" aria-pressed="true"><span class="i-voice"></span></button>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="en" aria-pressed="true">EN</button><button data-lang="ja" aria-pressed="false">あ</button>
+  </div>
+</header>
+<div class="rinbar">
+  <img class="rin" src="art/conductor.webp" alt="">
+  <div class="bubble"><p id="bubble"></p><button id="replay" class="replay" aria-label="Say it again"><span class="i-voice"></span></button></div>
+</div>
+<main id="stage"></main>
+<script src="voice/ready.js"></script>
+<script src="i18n.js"></script>
+<script src="core.js"></script>
+<script src="modes.js"></script>
+<script src="screens.js"></script>
+</body>
+</html>
